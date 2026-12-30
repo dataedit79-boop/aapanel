@@ -1,0 +1,11 @@
+{
+  "name": "Sistem Administrasi Terpadu Tata Usaha - SMK YPE SAMPANG",
+  "short_name": "Admin TU & LSP",
+  "description": "Sistem Informasi Administrasi Pengambilan Rapot dan Kartu Peserta Ujian LSP P1 Terintegrasi Supabase",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e254e",
+  "theme_color": "#0e254e",
+  "orientation": "any",
+  "lang": "id-ID"
+}
